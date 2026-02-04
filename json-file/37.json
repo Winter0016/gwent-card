@@ -1,0 +1,8 @@
+{
+  "name": "Dol Blathanna Scout",
+  "type": "Close Combat and Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/37.png",
+  "effect": "Agile",
+  "power": 6,
+  "faction": "Scoia'tael"
+}

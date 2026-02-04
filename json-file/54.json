@@ -1,0 +1,8 @@
+{
+  "name": "Black Infantry Archer",
+  "type": "Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/54.png",
+  "effect": "",
+  "power": 10,
+  "faction": "Nilfgaardian Empire"
+}

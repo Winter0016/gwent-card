@@ -1,0 +1,8 @@
+{
+  "name": "Isengrim Faoiltiarna",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/46.png",
+  "effect": "Hero, Morale Boost",
+  "power": 10,
+  "faction": "Scoia'tael"
+}

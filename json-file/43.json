@@ -1,0 +1,8 @@
+{
+  "name": "Schirru",
+  "type": "Siege Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/43.png",
+  "effect": "Scorch",
+  "power": 8,
+  "faction": "Scoia'tael"
+}

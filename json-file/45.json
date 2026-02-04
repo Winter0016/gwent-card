@@ -1,0 +1,8 @@
+{
+  "name": "Iorveth",
+  "type": "Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/45.png",
+  "effect": "Hero",
+  "power": 10,
+  "faction": "Scoia'tael"
+}

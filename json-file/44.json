@@ -1,0 +1,8 @@
+{
+  "name": "Milva",
+  "type": "Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/44.png",
+  "effect": "Morale Boost",
+  "power": 10,
+  "faction": "Scoia'tael"
+}

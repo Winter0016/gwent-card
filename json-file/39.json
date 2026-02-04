@@ -1,0 +1,8 @@
+{
+  "name": "Yaevinn",
+  "type": "Close Combat and Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/39.png",
+  "effect": "Agile",
+  "power": 6,
+  "faction": "Scoia'tael"
+}

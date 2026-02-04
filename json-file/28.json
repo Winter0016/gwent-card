@@ -1,0 +1,8 @@
+{
+  "name": "Elven Skirmisher",
+  "type": "Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/28.png",
+  "effect": "Muster",
+  "power": 2,
+  "faction": "Scoia'tael"
+}

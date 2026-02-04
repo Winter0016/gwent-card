@@ -1,0 +1,8 @@
+{
+  "name": "Vattier de Rideaux",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/65.png",
+  "effect": "Spy",
+  "power": 4,
+  "faction": "Nilfgaardian Empire"
+}

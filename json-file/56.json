@@ -1,0 +1,8 @@
+{
+  "name": "Young Emissary",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/56.png",
+  "effect": "Tight Bond",
+  "power": 5,
+  "faction": "Nilfgaardian Empire"
+}

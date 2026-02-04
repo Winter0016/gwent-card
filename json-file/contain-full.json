@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Impera Brigade Guard",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/49.png",
+    "effect": "Tight Bond",
+    "power": 3,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Puttkammer",
+    "type": "Ranged Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/50.png",
+    "effect": "",
+    "power": 3,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Rotten Mangonel",
+    "type": "Siege Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/51.png",
+    "effect": "",
+    "power": 3,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Stefan Skellen",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/52.png",
+    "effect": "Spy",
+    "power": 9,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Heavy Zerrikanian Fire Scorpion",
+    "type": "Siege Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/53.png",
+    "effect": "",
+    "power": 10,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Black Infantry Archer",
+    "type": "Ranged Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/54.png",
+    "effect": "",
+    "power": 10,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Tibor Eggebracht",
+    "type": "Ranged Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/55.png",
+    "effect": "Hero",
+    "power": 10,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Young Emissary",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/56.png",
+    "effect": "Tight Bond",
+    "power": 5,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Zerrikanian Fire Scorpion",
+    "type": "Siege Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/57.png",
+    "effect": "",
+    "power": 5,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Renuald aep Matsen",
+    "type": "Ranged Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/58.png",
+    "effect": "",
+    "power": 5,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Siege Engineer",
+    "type": "Siege Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/59.png",
+    "effect": "",
+    "power": 6,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Cahir Mawr Dyffryn aep Ceallach",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/60.png",
+    "effect": "",
+    "power": 6,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Fringilla Vigo",
+    "type": "Ranged Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/61.png",
+    "effect": "",
+    "power": 6,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Assire var Anahid",
+    "type": "Ranged Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/62.png",
+    "effect": "",
+    "power": 6,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Shilard Fitz-Oesterlen",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/63.png",
+    "effect": "Spy",
+    "power": 7,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Menno Coehorn",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/64.png",
+    "effect": "Hero, Medic",
+    "power": 10,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Vattier de Rideaux",
+    "type": "Close Combat Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/65.png",
+    "effect": "Spy",
+    "power": 4,
+    "faction": "Nilfgaardian Empire"
+  },
+  {
+    "name": "Morvran Voorhis",
+    "type": "Siege Unit",
+    "image": "https://winter0016.github.io/gwent-card/images/66.png",
+    "effect": "",
+    "power": 10,
+    "faction": "Nilfgaardian Empire"
+  }
+]

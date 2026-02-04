@@ -1,0 +1,8 @@
+{
+  "name": "Vrihedd Brigade Veteran",
+  "type": "Close Combat and Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/35.png",
+  "effect": "Agile",
+  "power": 5,
+  "faction": "Scoia'tael"
+}

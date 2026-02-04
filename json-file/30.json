@@ -1,0 +1,8 @@
+{
+  "name": "Dwarven Skirmisher",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/30.png",
+  "effect": "Muster",
+  "power": 3,
+  "faction": "Scoia'tael"
+}

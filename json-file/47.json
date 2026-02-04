@@ -1,0 +1,8 @@
+{
+  "name": "Saesenthessis",
+  "type": "Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/47.png",
+  "effect": "Hero",
+  "power": 10,
+  "faction": "Scoia'tael"
+}
