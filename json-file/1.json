@@ -1,0 +1,8 @@
+{
+  "name": "Kaedweni Siege Expert",
+  "type": "Siege Unit",
+  "image": "https://YOURNAME.github.io/cards/images/1.png",
+  "effect": "Morale Boost",
+  "power": 1,
+  "faction": "Northern Realms"
+}
