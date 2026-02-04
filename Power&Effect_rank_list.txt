@@ -1,10 +1,11 @@
 1️⃣ Base rarity by power (max power = 10)
 Power	Base Rarity
-1–2	Common
-3–4	Uncommon
-5–7	Rare
-8–9	Rare
-10	Hero
+Common (50%) → power ∈ {1,2}, uniform
+Uncommon (30%) → power ∈ {3,4,5}, uniform
+Rare (15%) → power ∈ {6,7}, uniform
+Rare+ (4%) → power ∈ {8,9}, uniform
+Hero (1%) → power = 10
+
 
 2️⃣ Ability rarity impact
 - +0 tier (low impact)

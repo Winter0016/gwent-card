@@ -4,5 +4,6 @@
   "image": "https://winter0016.github.io/gwent-card/images/5.png",
   "effect": "",
   "power": 2,
-  "faction": "Northern Realms"
+  "faction": "Northern Realms",
+  "rarity": "Common (50%)"
 }

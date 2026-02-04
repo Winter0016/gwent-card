@@ -4,5 +4,6 @@
   "image": "https://winter0016.github.io/gwent-card/images/27.png",
   "effect": "",
   "power": 1,
-  "faction": "Scoia'tael"
+  "faction": "Scoia'tael",
+  "rarity": "Common (50%)"
 }

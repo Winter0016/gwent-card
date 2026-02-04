@@ -4,5 +4,6 @@
   "image": "https://winter0016.github.io/gwent-card/images/40.png",
   "effect": "Agile",
   "power": 6,
-  "faction": "Scoia'tael"
+  "faction": "Scoia'tael",
+  "rarity": "Rare (15%)"
 }

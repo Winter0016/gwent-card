@@ -4,5 +4,6 @@
   "image": "https://winter0016.github.io/gwent-card/images/49.png",
   "effect": "Tight Bond",
   "power": 3,
-  "faction": "Nilfgaardian Empire"
+  "faction": "Nilfgaardian Empire",
+  "rarity": "Uncommon (30%)"
 }

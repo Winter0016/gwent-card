@@ -4,5 +4,6 @@
   "image": "https://winter0016.github.io/gwent-card/images/26.png",
   "effect": "Medic",
   "power": 0,
-  "faction": "Scoia'tael"
+  "faction": "Scoia'tael",
+  "rarity": "Unknown"
 }
