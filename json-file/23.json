@@ -1,0 +1,8 @@
+{
+  "name": "Esterad Thyssen",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/23.png",
+  "effect": "Hero",
+  "power": 10,
+  "faction": "Northern Realms"
+}

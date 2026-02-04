@@ -1,0 +1,8 @@
+{
+  "name": "Blue Stripes Commando",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/6.png",
+  "effect": "Tight Bond",
+  "power": 4,
+  "faction": "Northern Realms"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Poor F--king Infantry",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/3.png",
+  "effect": "Tight Bond",
+  "power": 1,
+  "faction": "Northern Realms"
+}

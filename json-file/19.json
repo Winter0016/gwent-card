@@ -1,0 +1,8 @@
+{
+  "name": "Trebuchet",
+  "type": "Siege Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/19.png",
+  "effect": "",
+  "power": 6,
+  "faction": "Northern Realms"
+}

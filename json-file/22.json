@@ -1,0 +1,8 @@
+{
+  "name": "Philippa Eilhart",
+  "type": "Ranged Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/22.png",
+  "effect": "Hero",
+  "power": 10,
+  "faction": "Northern Realms"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Siege Tower",
+  "type": "Siege Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/17.png",
+  "effect": "",
+  "power": 6,
+  "faction": "Northern Realms"
+}

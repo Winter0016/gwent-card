@@ -1,0 +1,8 @@
+{
+  "name": "Dun Banner Medic",
+  "type": "Siege Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/10.png",
+  "effect": "Medic",
+  "power": 5,
+  "faction": "Northern Realms"
+}

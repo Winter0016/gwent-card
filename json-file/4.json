@@ -1,0 +1,8 @@
+{
+  "name": "Thaler",
+  "type": "Close Combat Unit",
+  "image": "https://winter0016.github.io/gwent-card/images/4.png",
+  "effect": "Spy",
+  "power": 1,
+  "faction": "Northern Realms"
+}
